@@ -154,7 +154,7 @@ function initContactForm() {
 
     try {
       // Replace YOUR_FORMSPREE_ID with your actual Formspree form ID
-      const res = await fetch('https://formspree.io/f/xkgjndyk', {
+      const res = await fetch('https://formspree.io/f/xbgywqnp', {
         method: 'POST',
         body: new FormData(form),
         headers: { Accept: 'application/json' }
